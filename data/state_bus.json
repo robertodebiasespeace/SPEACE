@@ -1,0 +1,155 @@
+{
+  "circadian": {
+    "phase": "active",
+    "cycle": 0,
+    "is_deep_consolidation": false,
+    "time_in_phase_s": 0.0,
+    "next_phase": "consolidation",
+    "next_phase_in_s": 1200.0
+  },
+  "internal_state": {
+    "timestamp": "2026-04-29T23:11:30.191558",
+    "status": {
+      "ram_used_mb": 12717.4,
+      "ram_percent": 78.8,
+      "cpu_percent": 4.2,
+      "processes": 280
+    },
+    "alerts": [
+      "CRITICO: RAM a 12717MB (limite 8192MB)"
+    ]
+  },
+  "emotional_state": {
+    "valence": "curious",
+    "intensity": 0.2,
+    "action_bias": "explore"
+  },
+  "attention_state": {
+    "salience": 0.4,
+    "focus": [
+      "temporal",
+      "parietal",
+      "occipital",
+      "frontal",
+      "cingulate"
+    ],
+    "threshold": 0.3
+  },
+  "predictive_state": {
+    "current": "factual_memory_request",
+    "predictions": [
+      [
+        "general_reasoning",
+        0.5
+      ]
+    ],
+    "surprise": 0.5,
+    "propagate": true
+  },
+  "hippocampus_last": {
+    "memory_id": "ep-1777497090-0",
+    "tags": [
+      "memory_operation",
+      "planning",
+      "self_referential"
+    ]
+  },
+  "astrocyte_state": {
+    "support": {
+      "frontal": 0.72,
+      "temporal": 0.72,
+      "parietal": 0.8320000000000001,
+      "occipital": 0.8320000000000001,
+      "cingulate": 0.776,
+      "insula": 0.8320000000000001,
+      "thalamus": 0.664,
+      "basal_ganglia": 0.776,
+      "amygdala": 0.8320000000000001,
+      "hippocampus": 0.72,
+      "cerebellum": 0.8320000000000001,
+      "brainstem": 0.72,
+      "left_hemisphere": 0.72,
+      "right_hemisphere": 0.72
+    },
+    "energy": {
+      "frontal": 0.05,
+      "temporal": 0.05,
+      "parietal": 0.05,
+      "occipital": 0.05,
+      "cingulate": 0.05,
+      "insula": 0.05,
+      "thalamus": 0.05,
+      "basal_ganglia": 0.05,
+      "amygdala": 0.05,
+      "hippocampus": 0.05,
+      "cerebellum": 0.05,
+      "brainstem": 0.05,
+      "left_hemisphere": 0.05,
+      "right_hemisphere": 0.05
+    },
+    "plasticity": {
+      "thalamus": 0.07968000000000001
+    }
+  },
+  "unconscious_processes": {
+    "hemispheres": {
+      "content": "Sintesi bilaterale: [Rilevata richiesta di pianificazione; Rilevata richiesta di memoria] + [Potenziale evolutivo rilevato \u2014 possibili percorsi di crescita; Spinta creativa \u2014 generazione di connessioni inusuali]",
+      "activation": 0.75,
+      "confidence": 0.6,
+      "timestamp": 1777497090.1927521
+    }
+  },
+  "c_index": 0.27,
+  "cognitive_metrics": {
+    "emergence": 0.4112,
+    "novelty": 0.5,
+    "coherence": 0.5,
+    "adaptation": 0.3,
+    "memory_continuity": 0.1,
+    "self_generated_goals": 0.606,
+    "timestamp": 1777497115.463511
+  },
+  "neurotransmitters": {
+    "dopamine": 0.48,
+    "norepinephrine": 0.52,
+    "acetylcholine": 0.59,
+    "serotonin": 0.49
+  },
+  "criticality": {
+    "zone": "CRITICAL (optimal)",
+    "branching_ratio": 1.0,
+    "order_score": 0.5,
+    "chaos_score": 0.5,
+    "suggestion": "Mantenere equilibrio corrente",
+    "intervention": 0.0,
+    "target": 1.0
+  },
+  "fitness": {
+    "composite": 0.5612,
+    "components": {
+      "alignment": 0.5,
+      "performance": 0.411,
+      "stability": 1.0,
+      "efficiency": 0.448,
+      "emergence": 0.411
+    },
+    "weights": {
+      "alignment": 0.3,
+      "performance": 0.25,
+      "stability": 0.2,
+      "efficiency": 0.15,
+      "emergence": 0.1
+    },
+    "timestamp": 1777497115.463511
+  },
+  "working_memory": {
+    "buffer_size": 1,
+    "active_chunks": 0,
+    "active_keys": [],
+    "recent_turns": 1,
+    "oldest_turn_age_s": 0.0,
+    "goal_stack_depth": 0,
+    "current_goal": null
+  },
+  "total_thoughts": 1
+}
